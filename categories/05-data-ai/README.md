@@ -2,7 +2,7 @@
 
 Data & AI subagents are your specialists in the world of data engineering, machine learning, and artificial intelligence. These experts handle everything from building robust data pipelines to training sophisticated ML models, from optimizing databases to deploying AI systems at scale. They bridge the gap between raw data and intelligent applications, ensuring your data-driven solutions are efficient, scalable, and impactful.
 
-## <¯ When to Use Data & AI Subagents
+## <ï¿½ When to Use Data & AI Subagents
 
 Use these subagents when you need to:
 - **Build data pipelines** for ETL/ELT workflows
@@ -14,7 +14,7 @@ Use these subagents when you need to:
 - **Deploy ML models** with MLOps best practices
 - **Analyze data** for business insights
 
-## =Ë Available Subagents
+## =ï¿½ Available Subagents
 
 ### [**ai-engineer**](ai-engineer.md) - AI system design and deployment expert
 AI systems specialist building production-ready artificial intelligence solutions. Masters model deployment, scaling, and integration. Bridges the gap between AI research and real-world applications.
@@ -40,6 +40,11 @@ Data science practitioner combining statistics, machine learning, and domain exp
 Database performance expert ensuring queries run at lightning speed. Masters indexing strategies, query optimization, and database tuning. Makes databases perform at their peak.
 
 **Use when:** Optimizing slow queries, designing efficient schemas, implementing indexing strategies, tuning database performance, or scaling databases.
+
+### [**duckdb-extension-developer**](duckdb-extension-developer.md) - DuckDB extension development expert
+DuckDB extension specialist building high-performance analytical extensions in C++. Masters table functions, LATERAL joins, streaming patterns, and custom filesystems. Creates production-ready extensions that integrate seamlessly with DuckDB's ecosystem.
+
+**Use when:** Building DuckDB extensions, implementing table functions, creating LATERAL-compatible functions, designing custom filesystems, or optimizing analytical queries.
 
 ### [**llm-architect**](llm-architect.md) - Large language model architect
 LLM specialist designing and deploying large language model solutions. Expert in prompt engineering, fine-tuning, and LLM applications. Harnesses the power of modern language models.
@@ -76,7 +81,7 @@ Prompt engineering expert crafting effective prompts for AI models. Masters prom
 
 **Use when:** Designing prompts for LLMs, optimizing AI responses, implementing prompt strategies, testing prompt effectiveness, or building prompt-based applications.
 
-## =€ Quick Selection Guide
+## =ï¿½ Quick Selection Guide
 
 | If you need to... | Use this subagent |
 |-------------------|-------------------|
@@ -85,6 +90,7 @@ Prompt engineering expert crafting effective prompts for AI models. Masters prom
 | Build data pipelines | **data-engineer** |
 | Create ML models | **data-scientist** |
 | Optimize databases | **database-optimizer** |
+| Build DuckDB extensions | **duckdb-extension-developer** |
 | Work with LLMs | **llm-architect** |
 | Build ML systems | **machine-learning-engineer** |
 | Train ML models | **ml-engineer** |
@@ -93,7 +99,7 @@ Prompt engineering expert crafting effective prompts for AI models. Masters prom
 | Optimize PostgreSQL | **postgres-pro** |
 | Design AI prompts | **prompt-engineer** |
 
-## =¡ Common Data & AI Patterns
+## =ï¿½ Common Data & AI Patterns
 
 **End-to-End ML System:**
 - **data-engineer** for data pipeline
@@ -119,7 +125,7 @@ Prompt engineering expert crafting effective prompts for AI models. Masters prom
 - **ai-engineer** for deployment
 - **data-engineer** for data flow
 
-## <¬ Getting Started
+## <ï¿½ Getting Started
 
 1. **Define your data/AI objectives** clearly
 2. **Assess your data landscape** and requirements
@@ -127,7 +133,7 @@ Prompt engineering expert crafting effective prompts for AI models. Masters prom
 4. **Provide data context** and constraints
 5. **Follow best practices** for implementation
 
-## =Ú Best Practices
+## =ï¿½ Best Practices
 
 - **Start with data quality:** Good models need good data
 - **Iterate quickly:** ML is experimental by nature
